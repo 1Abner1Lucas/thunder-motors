@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Russo+One&family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="main.css" />
+
+    <title>Thunder Motors</title>
+  </head>
+  <body>
+    <header
+      class="navbar navbar-expand-lg sticky-top p-4 bg-dark navbar-dark"
+      id="cabecalho"
+    >
+      <div class="container">
+        <h1 class="navbar-brand m-0 section-title text-uppercase">
+          Thunder Motors
+        </h1>
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu-navegacao"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <nav
+          class="navbar-collapse collapse justify-content-end"
+          id="menu-navegacao"
+        >
+          <ul class="nav nav-pills d-block d-md-flex">
+            <li class="nav-item fw-bold">
+              <a href="#sobre" class="nav-link text-white">
+                <i class="bi bi-speedometer2 me-1"></i>
+                Sobre Nós
+              </a>
+            </li>
+            <li class="nav-item fw-bold">
+              <a href="#modelos" class="nav-link text-white">
+                <i class="bi bi-bicycle me-1"></i>
+                Modelos
+              </a>
+            </li>
+            <li class="nav-item fw-bold">
+              <a href="#servicos" class="nav-link text-white">
+                <i class="bi bi-tools me-1"></i>
+                Serviços
+              </a>
+            </li>
+            <li class="nav-item fw-bold">
+              <a href="#contato" class="nav-link text-white">
+                <i class="bi bi-chat-dots me-1"></i>
+                Contato
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div
+      data-bs-spy="scroll"
+      data-bs-target="#cabecalho"
+      data-bs-smooth-scroll="true"
+    >
+      <section id="sobre" class="bg-light pt-5 pb-5">
+        <div class="carousel slide" data-bs-ride="carousel" id="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="3000">
+              <img
+                class="w-100"
+                src="media/slides/moto1.jpg"
+                alt="Moto esportiva em destaque"
+              />
+            </div>
+            <div class="carousel-item" data-bs-interval="3000">
+              <img
+                class="w-100"
+                src="media/slides/moto2.jpg"
+                alt="Motociclista na estrada"
+              />
+            </div>
+            <div class="carousel-item" data-bs-interval="3000">
+              <img
+                class="w-100"
+                src="media/slides/moto3.jpg"
+                alt="Moto custom em exposição"
+              />
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <div class="container mt-5">
+          <div class="row">
+            <div class="col-md-6">
+              <img
+                src="media/sobre-oficina.png"
+                class="d-block w-100 rounded"
+                alt="Foto da oficina Thunder Motors"
+              />
+            </div>
+            <div class="col-md-6 mt-3 mt-md-0">
+              <h2 class="section-title text-uppercase fw-bold">
+                Sobre a <span class="text-danger">Thunder Motors</span>
+              </h2>
+              <p>
+                Somos apaixonados por duas rodas. A Thunder Motors nasceu para
+                entregar desempenho, estilo e liberdade em cada curva.
+                Trabalhamos com as principais marcas e também criamos projetos
+                custom sob medida.
+              </p>
+              <ul>
+                <li>Modelos novos e seminovos</li>
+                <li>Customização completa</li>
+                <li>Assistência técnica especializada</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="modelos" class="pt-5 pb-5 bg-dark text-white">
+        <div class="container">
+          <h2 class="section-title text-center text-uppercase mb-5">
+            Nossos <span class="text-danger">Modelos</span>
+          </h2>
+          <div class="row">
+            <div class="col-md-4 mb-4">
+              <img
+                src="media/modelos/esportiva.jpg"
+                class="w-100 rounded mb-3"
+                alt="Moto esportiva"
+              />
+              <h4 class="fw-bold">Moto Esportiva</h4>
+              <p>
+                Velocidade, precisão e design agressivo para quem vive na faixa
+                da adrenalina.
+              </p>
+            </div>
+            <div class="col-md-4 mb-4">
+              <img
+                src="media/modelos/custom.jpg"
+                class="w-100 rounded mb-3"
+                alt="Moto custom"
+              />
+              <h4 class="fw-bold">Moto Custom</h4>
+              <p>
+                Estilo retrô e conforto moderno — ideal para quem quer pilotar
+                com atitude.
+              </p>
+            </div>
+            <div class="col-md-4 mb-4">
+              <img
+                src="media/modelos/trilha.jpg"
+                class="w-100 rounded mb-3"
+                alt="Moto trilha"
+              />
+              <h4 class="fw-bold">Moto de Trilha</h4>
+              <p>Desbrave terrenos difíceis com potência e controle total.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicos" class="pt-5 pb-5">
+        <div class="container">
+          <h2 class="section-title text-center text-uppercase mb-5">
+            Nossos <span class="text-danger">Serviços</span>
+          </h2>
+          <div class="row">
+            <div class="col-md-4 text-center mb-4">
+              <i class="bi bi-tools fs-1 text-danger"></i>
+              <h4 class="fw-bold mt-3">Oficina Especializada</h4>
+              <p>
+                Manutenção e revisão com mecânicos certificados e equipamentos
+                de ponta.
+              </p>
+            </div>
+            <div class="col-md-4 text-center mb-4">
+              <i class="bi bi-paint-bucket fs-1 text-danger"></i>
+              <h4 class="fw-bold mt-3">Customização</h4>
+              <p>
+                Personalize sua moto com pintura, escapamento e acessórios
+                exclusivos.
+              </p>
+            </div>
+            <div class="col-md-4 text-center mb-4">
+              <i class="bi bi-shield-check fs-1 text-danger"></i>
+              <h4 class="fw-bold mt-3">Garantia e Peças Originais</h4>
+              <p>
+                Trabalhamos apenas com peças certificadas e garantia de fábrica.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="bg-light pt-5 pb-5">
+        <div class="container">
+          <h2 class="section-title text-center text-uppercase mb-5">
+            Fale <span class="text-danger">Conosco</span>
+          </h2>
+          <div class="row">
+            <div class="col-md-6">
+              <form>
+                <div class="mb-3">
+                  <label for="nome" class="form-label fw-bold">Seu nome</label>
+                  <input type="text" id="nome" class="form-control" required />
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label fw-bold"
+                    >Seu email</label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    class="form-control"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="mensagem" class="form-label fw-bold"
+                    >Mensagem</label
+                  >
+                  <textarea id="mensagem" class="form-control"></textarea>
+                </div>
+                <button type="submit" class="btn btn-danger fw-bold">
+                  Enviar
+                </button>
+              </form>
+            </div>
+            <div class="col-md-6">
+              <h3 class="fw-bold">
+                <i class="bi bi-geo-alt-fill text-danger"></i> Endereço
+              </h3>
+              <p>Av. das Rodas 299 - Fortaleza, CE</p>
+              <h3 class="fw-bold mt-4">
+                <i class="bi bi-whatsapp text-danger"></i> Contato
+              </h3>
+              <p>(85) 99999-9999</p>
+              <h3 class="fw-bold mt-4">
+                <i class="bi bi-instagram text-danger"></i> Redes Sociais
+              </h3>
+              <p>@thundermotorsbr</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
